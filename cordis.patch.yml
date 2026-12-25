@@ -1,0 +1,7 @@
+# dsh-workspace-status bundle patch.
+# Adds only the status-icon overlay row. Official ui-workspace and
+# @lkzc19/dsh-workspace-virtual-groups both stay enabled.
+- insert:
+    - id: workspace-status
+      name: '@caorenmei/dsh-workspace-status'
+      config: {}
