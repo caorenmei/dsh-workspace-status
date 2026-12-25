@@ -1,7 +1,7 @@
 import { mountWorkspaceStatus, type ClientContextLike } from './overlay.ts'
 
 /** Services waited for by the client fiber; facts come only from these public faces. */
-export const inject = ['sessions', 'workspaces', 'uiSession.sessionStatus', 'locale'] as const
+export const inject = ['sessions', 'workspaces', 'uiSession', 'uiSession.sessionStatus', 'locale'] as const
 
 interface ClientApplyContext extends ClientContextLike {
   effect(setup: () => () => void, label?: string): void

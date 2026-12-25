@@ -1,6 +1,6 @@
 {
   "name": "@caorenmei/dsh-workspace-status",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "只显示图标的工作区与虚拟分组会话状态：运行转圈，阻塞时与会话行一致的待处理状态点。",
   "type": "module",
   "license": "MIT",
